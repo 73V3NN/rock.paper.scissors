@@ -9,4 +9,16 @@ function getComputerChoice(){
     }
 }
 
-console.log(getComputerChoice())
+
+function getHumanChoice(){
+    let choise = prompt('Select Rock, Papper or Scissors').toLowerCase();
+        if (choise === 'rock' ||
+            choise === 'papper'||
+            choise === 'scissors'){
+        return getComputerChoice();
+        }else{
+            return "No is the response expected"
+        }
+    }
+
+console.log(getHumanChoice())
