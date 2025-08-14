@@ -11,14 +11,16 @@ function getComputerChoice(){
 
 
 function getHumanChoice(){
-    let choise = prompt('Select Rock, Papper or Scissors').toLowerCase();
-        if (choise === 'rock' ||
-            choise === 'papper'||
-            choise === 'scissors'){
-        return getComputerChoice();
-        }else{
-            return "No is the response expected"
-        }
+    let choise = Number(prompt('Select 1 for Rock, 2 for Papper or 3 for Scissors'));
+    if (choise === 1){
+        return 'Rock'
+    } else if (choise === 2){
+        return 'Paper'
+    } else if(choise === 3){
+        return 'Scissors'
+    } else {
+        return 'Syntax Error'
     }
+}
 
 console.log(getHumanChoice())
