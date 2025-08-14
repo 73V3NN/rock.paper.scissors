@@ -1,0 +1,2 @@
+defunir FUNCION que devuelva Rock, Papper o Scissors segun lo que el usuario ingrese
+utilizar el metodo de solicitud para obtener la entrada del usuario
