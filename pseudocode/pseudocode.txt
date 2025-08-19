@@ -1,0 +1,11 @@
+que problema tengo?
+tengo que crear una funcion que llame a la funcion que juega las rondas 5 veces
+haga un seguimiento del puntaje
+y declare al ganador al final
+
+
+como hago que playground se llame 5 veces?
+creo la funcion
+dentro llamo a playGround 5 veces
+como?
+escribiendo playRound 5 veces
